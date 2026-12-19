@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Markcel Roble Labiste ♡ My Melody | Educational Tour Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo"><img src="images/mymelody_icon.jpg" alt="My Melody" style="height:28px; vertical-align:middle; margin-right:6px; border-radius:50%;"> Markcel<span>.</span></a>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#tours" class="nav-link">Tours</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-greeting">Hello, I'm</p>
+                <h1 class="hero-name">Markcel Roble Labiste</h1>
+                <p class="hero-moto">"We don’t fix bugs; we just move them to a different department."</p>
+                <p class="hero-subtitle">IT Student • Educational Tour Explorer • Creative Problem Solver</p>
+                <div class="hero-buttons">
+                    <a href="#tours" class="btn btn-primary">Explore My Tours</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <img src="images/profile.jpg" alt="Markcel Roble Labiste" class="profile-img">
+                    <div class="image-glow"></div>
+                    <img src="images/mymelody_char.jpg" alt="My Melody" style="position:absolute; bottom:10px; right:-20px; width:120px; height:120px; border-radius:50%; border:4px solid white; box-shadow:0 8px 20px rgba(255,143,171,0.4);">
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="bio-card">
+                        <p>I'm <strong>Markcel Roble Labiste</strong>, an IT student who enjoys solving problems with a mix of logic and creativity.</p>
+                        <p>The Interactive Davao Educational Tour let me see real software teams and public safety offices in action. Those visits shaped how I think about technology in the real world.</p>
+                        <p class="motto-quote">“We don’t fix bugs; we just move them to a different department.”</p>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>4</h3>
+                            <p>Companies Visited</p>
+                        </div>
+                        <div class="stat">
+                            <h3>2026</h3>
+                            <p>Tour Year</p>
+                        </div>
+                        <div class="stat">
+                            <h3>∞</h3>
+                            <p>Ideas Learned</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-highlights">
+                    <div class="highlight-card">
+                        <i class="fas fa-code"></i>
+                        <h4>Real Coding Environments</h4>
+                        <p>Observed actual developer workstations and project setups.</p>
+                    </div>
+                    <div class="highlight-card">
+                        <i class="fas fa-handshake"></i>
+                        <h4>Team Collaboration</h4>
+                        <p>Saw how teams communicate and work together on software projects.</p>
+                    </div>
+                    <div class="highlight-card">
+                        <i class="fas fa-ambulance"></i>
+                        <h4>Emergency Systems</h4>
+                        <p>Learned how technology supports disaster response and city safety.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tours Section -->
+    <section id="tours" class="tours">
+        <div class="container">
+            <h2 class="section-title">Educational Tours</h2>
+            <p class="section-subtitle">Highlights from my Interactive Davao Educational Tour</p>
+            <div class="tours-grid">
+                <!-- Jairosoft Tour -->
+                <div class="tour-card" data-company="jairosoft">
+                    <div class="tour-image">
+                        <img src="images/jairosoft1.jpg" alt="Jairosoft Presentation">
+                        <div class="tour-badge">Jairosoft JIT</div>
+                    </div>
+                    <div class="tour-content">
+                        <h3>Jairosoft JIT Company Visit</h3>
+                        <p class="tour-date"><i class="far fa-calendar"></i> Educational Tour 2026</p>
+                        <p class="tour-desc">Gathered with classmates for a presentation on how the job in software has changed, exploring modern development practices inside the company.</p>
+                        <div class="tour-journal">
+                            <h4>Journal Entry</h4>
+                            <p>"Watching the presentation about the evolving software job while surrounded by my classmates made the concepts feel real and relevant."</p>
+                        </div>
+                        <button class="btn-expand" data-target="jairosoft-details">Read Full Journal</button>
+                    </div>
+                </div>
+
+                <!-- Active Systems Tour -->
+                <div class="tour-card" data-company="active">
+                    <div class="tour-image">
+                        <img src="images/active_office.jpg" alt="Active Systems Office">
+                        <div class="tour-badge">Active Systems</div>
+                    </div>
+                    <div class="tour-content">
+                        <h3>Active Systems Visit</h3>
+                        <p class="tour-date"><i class="far fa-calendar"></i> Educational Tour 2026</p>
+                        <p class="tour-desc">Explored the office workspace featuring their systems on screen, workstations, and festive Christmas decorations that made the environment welcoming.</p>
+                        <div class="tour-journal">
+                            <h4>Journal Entry</h4>
+                            <p>"The combination of professional monitors showing ActiveSystems and the cheerful Christmas tree showed a company that balances work with a positive culture."</p>
+                        </div>
+                        <button class="btn-expand" data-target="active-details">Read Full Journal</button>
+                    </div>
+                </div>
+
+                <!-- CDRRMO Tour -->
+                <div class="tour-card" data-company="cdrrmo">
+                    <div class="tour-image">
+                        <img src="images/cdrrmo1.jpg" alt="CDRRMO Central 911">
+                        <div class="tour-badge">CDRRMO</div>
+                    </div>
+                    <div class="tour-content">
+                        <h3>City Disaster Risk Reduction and Management Office</h3>
+                        <p class="tour-date"><i class="far fa-calendar"></i> Educational Tour 2026</p>
+                        <p class="tour-desc">Visited the Central 911 facility and observed emergency response vehicles and teams preparing for community safety operations.</p>
+                        <div class="tour-journal">
+                            <h4>Journal Entry</h4>
+                            <p>"Standing outside Central 911 with classmates and later seeing the ambulance team in action highlighted how coordinated response saves lives."</p>
+                        </div>
+                        <button class="btn-expand" data-target="cdrrmo-details">Read Full Journal</button>
+                    </div>
+                </div>
+
+                <!-- PSSO Tour -->
+                <div class="tour-card" data-company="psso">
+                    <div class="tour-image">
+                        <img src="images/psso_building.jpg" alt="PSSO Building">
+                        <div class="tour-badge">PSSO</div>
+                    </div>
+                    <div class="tour-content">
+                        <h3>Public Safety & Security Office</h3>
+                        <p class="tour-date"><i class="far fa-calendar"></i> Educational Tour 2026</p>
+                        <p class="tour-desc">Toured the modern Public Safety & Security Office building and learned about the systems that help keep Davao City safe.</p>
+                        <div class="tour-journal">
+                            <h4>Journal Entry</h4>
+                            <p>"The large, professional building with its clear signage showed the importance of organized public safety infrastructure."</p>
+                        </div>
+                        <button class="btn-expand" data-target="psso-details">Read Full Journal</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Expanded Journal Details -->
+            <div id="jairosoft-details" class="journal-modal">
+                <div class="modal-content">
+                    <button class="close-modal">&times;</button>
+                    <h3>Full Journal: Jairosoft JIT Visit</h3>
+                    <div class="modal-images">
+                        <img src="images/jairosoft1.jpg" alt="Students at presentation">
+                        <img src="images/jairosoft2.jpg" alt="Presentation screen">
+                    </div>
+                    <p>Our time at Jairosoft involved gathering in a bright conference area where we watched a presentation titled “The job has changed.” It focused on how software roles evolve with new tools and expectations.</p>
+                    <p>Seeing classmates engaged and the modern setup made me appreciate how companies invest in continuous learning for their teams.</p>
+                    <p>Key takeaways:</p>
+                    <ul>
+                        <li>Software jobs keep evolving</li>
+                        <li>Importance of continuous learning</li>
+                        <li>Collaborative team environments</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div id="active-details" class="journal-modal">
+                <div class="modal-content">
+                    <button class="close-modal">&times;</button>
+                    <h3>Full Journal: Active Systems Visit</h3>
+                    <div class="modal-images">
+                        <img src="images/active_office.jpg" alt="Active Systems office with Christmas tree">
+                    </div>
+                    <p>At Active Systems we saw a functional office with dual monitors, workstations, and a festive Christmas tree that added warmth to the space. The screen displayed their branding, showing active client work.</p>
+                    <p>It was clear they maintain both productivity and a friendly atmosphere for their developers.</p>
+                    <p>Key takeaways:</p>
+                    <ul>
+                        <li>Real client work in progress</li>
+                        <li>Balanced work culture</li>
+                        <li>Professional yet approachable environment</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div id="cdrrmo-details" class="journal-modal">
+                <div class="modal-content">
+                    <button class="close-modal">&times;</button>
+                    <h3>Full Journal: CDRRMO Visit</h3>
+                    <div class="modal-images">
+                        <img src="images/cdrrmo1.jpg" alt="Outside Central 911">
+                        <img src="images/cdrrmo2.jpg" alt="Ambulance and response team">
+                    </div>
+                    <p>The CDRRMO visit started outside the Central 911 facility and continued into the garage area where we met the response team beside an ambulance. They explained equipment and procedures used during emergencies.</p>
+                    <p>It gave a clear picture of how technology, vehicles, and trained people work together for public safety.</p>
+                    <p>Key takeaways:</p>
+                    <ul>
+                        <li>Emergency response coordination</li>
+                        <li>Role of specialized vehicles</li>
+                        <li>Technology supporting disaster management</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div id="psso-details" class="journal-modal">
+                <div class="modal-content">
+                    <button class="close-modal">&times;</button>
+                    <h3>Full Journal: Public Safety & Security Office</h3>
+                    <div class="modal-images">
+                        <img src="images/psso_building.jpg" alt="PSSO Building exterior">
+                    </div>
+                    <p>The Public Safety & Security Office stands as a modern facility dedicated to city safety. The clear exterior signage and professional architecture reflect the organized nature of their operations.</p>
+                    <p>Learning about their systems reinforced how structured processes and technology protect the community.</p>
+                    <p>Key takeaways:</p>
+                    <ul>
+                        <li>Organized public safety infrastructure</li>
+                        <li>Importance of professional facilities</li>
+                        <li>Technology in security operations</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Photo Gallery</h2>
+            <p class="section-subtitle">Moments from the educational tour</p>
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All Photos</button>
+                <button class="filter-btn" data-filter="jairosoft">Jairosoft</button>
+                <button class="filter-btn" data-filter="active">Active Systems</button>
+                <button class="filter-btn" data-filter="cdrrmo">CDRRMO</button>
+                <button class="filter-btn" data-filter="psso">PSSO</button>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="jairosoft">
+                    <img src="images/jairosoft1.jpg" alt="Students at Jairosoft presentation" class="gallery-img">
+                    <div class="gallery-overlay"><p>Jairosoft Presentation</p></div>
+                </div>
+                <div class="gallery-item" data-category="jairosoft">
+                    <img src="images/jairosoft2.jpg" alt="The job has changed presentation" class="gallery-img">
+                    <div class="gallery-overlay"><p>The Job Has Changed</p></div>
+                </div>
+                <div class="gallery-item" data-category="active">
+                    <img src="images/active_office.jpg" alt="Active Systems Office" class="gallery-img">
+                    <div class="gallery-overlay"><p>Active Systems Office</p></div>
+                </div>
+                <div class="gallery-item" data-category="cdrrmo">
+                    <img src="images/cdrrmo1.jpg" alt="Outside Central 911" class="gallery-img">
+                    <div class="gallery-overlay"><p>Central 911</p></div>
+                </div>
+                <div class="gallery-item" data-category="cdrrmo">
+                    <img src="images/cdrrmo2.jpg" alt="Ambulance team" class="gallery-img">
+                    <div class="gallery-overlay"><p>Response Team</p></div>
+                </div>
+                <div class="gallery-item" data-category="psso">
+                    <img src="images/psso_building.jpg" alt="PSSO Building" class="gallery-img">
+                    <div class="gallery-overlay"><p>Public Safety & Security Office</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+        <div class="lightbox-caption"></div>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Let's connect and discuss technology, projects, or opportunities</p>
+            <div class="contact-content">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>markcel.labiste@hcdc.edu.ph</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Davao City, Philippines</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-graduation-cap"></i>
+                        <p>IT Student • Educational Tour Participant</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Markcel Roble Labiste ♡ My Melody Theme • Interactive Davao Educational Tour Portfolio</p>
+            <p class="footer-moto">"We don’t fix bugs; we just move them to a different department."</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
